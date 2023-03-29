@@ -4,7 +4,7 @@ Before choosing specific Azure resources, it is essential to understand the requ
 
 Decided to make comparison of alternative Azure resources that could be considered for this project, along with the reasons why the some choices may still be preferable.
 
-# Decision
+# Overview
 
 ## Azure App Service (Linux) with Docker vs. Azure Kubernetes Service (AKS)
 
@@ -30,3 +30,29 @@ Decided to make comparison of alternative Azure resources that could be consider
 * Application Insights focuses on monitoring application performance and user experience, while Log Analytics is more focused on collecting and analyzing logs and metrics from various Azure resources.
 * Azure Log Analytics was chosen for this project because it offers a broader scope of monitoring capabilities for the entire environment, including App Service, Azure Database for MySQL and Azure Functions.
 
+# Decision
+
+The chosen Azure resources align with the customer's requirements and provide a scalable, secure and highly available solution that is cost-optimized and easy to maintain and develop in the future.
+
+## Azure App Service (Linux) with Docker
+
+The Ghost Blog platform is available as a Docker image (ghost:alpine) on Docker Hub, making it convenient to use a service that supports Docker containers.
+Azure App Service (Linux) allows for easy deployment and management of Docker containers and provides built-in features like custom domains, SSL, and autoscaling.
+App Service (Linux) also supports multiple deployment slots, which simplifies the process of releasing new versions of the application without downtime.
+
+## Azure Database for MySQL
+
+Ghost Blog platform requires a MySQL database for its backend.
+Azure Database for MySQL is a fully managed, scalable, and secure service that simplifies database management and maintenance.
+The service offers geo-redundancy and built-in monitoring, which aligns with the customer's requirements for high availability and observability.
+
+## Azure Functions
+
+The customer requires a serverless solution to delete all posts at once.
+Azure Functions provide a scalable and cost-effective serverless option that can be easily integrated with the Ghost Blog platform.
+Azure Functions also support monitoring and alerting through Log Analytics, addressing the customer's observability needs.
+Azure Log Analytics:
+
+The customer needs tools to support their operations and help them visualize and debug the state of the environment.
+Azure Log Analytics collects and analyzes logs and metrics from various Azure resources, such as App Service, Azure Database for MySQL, and Azure Functions.
+The service helps improve troubleshooting capabilities and optimize performance, meeting the customer's requirements for observability.

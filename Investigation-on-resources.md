@@ -51,7 +51,8 @@ The service offers geo-redundancy and built-in monitoring, which aligns with the
 The customer requires a serverless solution to delete all posts at once.
 Azure Functions provide a scalable and cost-effective serverless option that can be easily integrated with the Ghost Blog platform.
 Azure Functions also support monitoring and alerting through Log Analytics, addressing the customer's observability needs.
-Azure Log Analytics:
+
+## Azure Log Analytics
 
 The customer needs tools to support their operations and help them visualize and debug the state of the environment.
 Azure Log Analytics collects and analyzes logs and metrics from various Azure resources, such as App Service, Azure Database for MySQL, and Azure Functions.
